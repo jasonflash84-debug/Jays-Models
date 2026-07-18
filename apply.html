@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JAY'S MODELS | Apply</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <span class="logo">JAY'S MODELS</span>
+      <p class="tagline">Apply & Begin Your Journey</p>
+    </div>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="catalogue.html">Catalogue</a>
+      <a href="#application">Register</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-intro">
+      <h1>Application Page</h1>
+      <p>Our registration is designed to be clear, empowering, and supportive for young talent.</p>
+    </section>
+
+    <section id="application" class="application-panel">
+      <div class="application-copy">
+        <h2>Why Join JAY'S MODELS?</h2>
+        <ul>
+          <li>Professional mentorship from industry leaders.</li>
+          <li>Media-ready portfolio guidance and brand positioning.</li>
+          <li>Access to strategic sponsors and campaign opportunities.</li>
+          <li>Community support tailored for ages 14-27.</li>
+        </ul>
+      </div>
+      <form class="application-form">
+        <h2>Register as a Model</h2>
+        <label>
+          Full Name
+          <input type="text" name="fullName" placeholder="Your name" required />
+        </label>
+        <label>
+          Age
+          <input type="number" name="age" min="14" max="27" placeholder="14-27" required />
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" placeholder="you@example.com" required />
+        </label>
+        <label>
+          Phone
+          <input type="tel" name="phone" placeholder="+1 234 567 8900" required />
+        </label>
+        <label>
+          City
+          <input type="text" name="city" placeholder="City, State" required />
+        </label>
+        <label>
+          Style Focus
+          <select name="focus" required>
+            <option value="fashion">Fashion</option>
+            <option value="editorial">Editorial</option>
+            <option value="commercial">Commercial</option>
+            <option value="lifestyle">Lifestyle</option>
+            <option value="fitness">Fitness</option>
+          </select>
+        </label>
+        <label>
+          Why should JAY'S MODELS pick you?
+          <textarea name="story" rows="5" placeholder="Share your story, goals, and creative vision." required></textarea>
+        </label>
+        <div class="form-actions">
+          <button type="submit" class="button button-primary">Submit Application</button>
+          <button type="reset" class="button button-secondary">Clear Form</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="process-grid">
+      <div>
+        <h2>How It Works</h2>
+        <ol>
+          <li>Fill out the application with honest experience and personality.</li>
+          <li>We review every submission and connect with promising talent.</li>
+          <li>Successful applicants receive mentorship, portfolio strategy, and exposure.</li>
+        </ol>
+      </div>
+      <div>
+        <h2>Ready for support?</h2>
+        <p>Our team helps young models develop style, photogenic confidence, and lasting industry skills.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <p>© 2026 JAY'S MODELS</p>
+      <p>Fashion. Talent. Tomorrow.</p>
+    </div>
+    <nav class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="catalogue.html">Catalogue</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </footer>
+
+  <script src="chatbot.js"></script>
+</body>
+</html>

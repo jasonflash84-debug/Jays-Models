@@ -1,0 +1,444 @@
+:root {
+  --bg: #0f1118;
+  --surface: #141923;
+  --surface-alt: #1f2430;
+  --text: #f8f9fb;
+  --muted: #9aa5b1;
+  --accent: #f06292;
+  --accent-soft: #ffe6f0;
+  --border: rgba(255, 255, 255, 0.1);
+  --shadow: 0 24px 80px rgba(0, 0, 0, 0.25);
+  --radius: 24px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background: radial-gradient(circle at top, rgba(240, 98, 146, 0.12), transparent 35%),
+    linear-gradient(180deg, #0f1118 0%, #131622 100%);
+  color: var(--text);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img,
+svg {
+  max-width: 100%;
+}
+
+.site-header,
+.site-footer {
+  width: min(1200px, 100% - 32px);
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 24px 0;
+}
+
+.site-header {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.brand {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.logo {
+  font-size: clamp(1.8rem, 2.4vw, 2.8rem);
+  font-weight: 800;
+  letter-spacing: -0.05em;
+}
+
+.tagline {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.main-nav,
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: center;
+}
+
+main {
+  width: min(1200px, 100% - 32px);
+  margin: 0 auto;
+  padding: 24px 0 48px;
+}
+
+.hero,
+.page-intro,
+.about-hero,
+.contact-hero {
+  display: grid;
+  gap: 24px;
+  padding: 40px 0;
+}
+
+.hero {
+  grid-template-columns: 1.2fr 0.8fr;
+  align-items: center;
+}
+
+.hero-copy h1,
+.page-intro h1,
+.about-hero h1,
+.contact-hero h1 {
+  font-size: clamp(2.8rem, 4vw, 4.4rem);
+  margin: 0 0 16px;
+  line-height: 1.01;
+}
+
+.hero-copy p,
+.page-intro p,
+.hero-card p,
+.feature-block p,
+.mission-card p,
+.content-section p,
+.partner-values p,
+.contact-card p,
+.application-copy p {
+  color: var(--muted);
+  line-height: 1.8;
+}
+
+.hero-actions,
+.catalogue-actions,
+.partners-cta,
+.form-actions {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-top: 24px;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 24px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  font-weight: 700;
+  transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+}
+
+.button:hover {
+  transform: translateY(-1px);
+}
+
+.button-primary {
+  background: var(--accent);
+  color: #08111f;
+}
+
+.button-secondary {
+  background: transparent;
+  border-color: rgba(255, 255, 255, 0.14);
+  color: var(--text);
+}
+
+.hero-visual {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+}
+
+.hero-card,
+.catalogue-card,
+.contact-card,
+.mission-card,
+.application-form,
+.contact-form,
+.map-placeholder,
+.chat-wrapper,
+.feature-block,
+.partner-values > div,
+.process-grid > div,
+.about-cta {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 24px;
+}
+
+.hero-card {
+  min-height: 160px;
+}
+
+.highlight-card {
+  background: linear-gradient(180deg, rgba(240, 98, 146, 0.18), rgba(255, 255, 255, 0.03));
+}
+
+.badge {
+  display: inline-flex;
+  margin-bottom: 12px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(240, 98, 146, 0.15);
+  color: #ffcee7;
+  font-size: 0.85rem;
+  letter-spacing: 0.02em;
+}
+
+.card-grid,
+.partners-grid,
+.contact-grid,
+.mission-grid,
+.why-join-grid,
+.process-grid,
+.overview-grid {
+  display: grid;
+  gap: 24px;
+}
+
+.card-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.partners-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.contact-grid,
+.mission-grid,
+.why-join-grid,
+.process-grid,
+.overview-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.catalogue-card h3,
+.feature-block h2,
+.mission-card h2,
+.content-section h2,
+.partner-values h2,
+.contact-card h2,
+.application-form h2,
+.contact-form h2,
+.about-cta h2 {
+  margin: 0 0 14px;
+}
+
+.catalogue-card ul,
+.mission-card ul,
+.contact-card ul,
+.application-copy ul,
+.content-section ul {
+  padding-left: 18px;
+  margin: 0;
+  color: var(--muted);
+}
+
+.application-form,
+.contact-form {
+  display: grid;
+  gap: 18px;
+}
+
+.application-form label,
+.contact-form label {
+  display: grid;
+  gap: 10px;
+  font-size: 0.95rem;
+  color: #e7ecf2;
+}
+
+.application-form input,
+.application-form select,
+.application-form textarea,
+.contact-form input,
+.contact-form select,
+.contact-form textarea,
+#chatInput {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: var(--text);
+  padding: 14px 16px;
+  border-radius: 18px;
+  outline: none;
+}
+
+.application-form input:focus,
+.application-form select:focus,
+.application-form textarea:focus,
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus,
+#chatInput:focus {
+  border-color: rgba(240, 98, 146, 0.45);
+}
+
+.map-placeholder {
+  min-height: 220px;
+  display: grid;
+  place-items: center;
+  color: var(--muted);
+}
+
+.chatbot-panel {
+  padding: 32px 0 0;
+}
+
+.chat-wrapper {
+  display: grid;
+  gap: 16px;
+}
+
+.chat-window {
+  min-height: 280px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: var(--radius);
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.chat-message {
+  margin-bottom: 18px;
+  display: grid;
+  gap: 8px;
+}
+
+.chat-message.user {
+  text-align: right;
+}
+
+.chat-message .message-label {
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.chat-message p {
+  margin: 0;
+  line-height: 1.75;
+  padding: 16px;
+  border-radius: 20px;
+}
+
+.chat-message.user p {
+  background: rgba(240, 98, 146, 0.16);
+  color: #ffdfed;
+}
+
+.chat-message.bot p {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.chat-form {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 14px;
+}
+
+.chat-form button {
+  min-width: 120px;
+}
+
+.page-intro p,
+.about-hero p,
+.contact-hero p {
+  max-width: 740px;
+}
+
+.catalogue-nav {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 18px;
+}
+
+.catalogue-nav a {
+  padding: 10px 18px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--text);
+}
+
+.feature-sections {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.section-heading {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.application-panel {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: 1fr 1.25fr;
+}
+
+.partner-values,
+.process-grid {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: 1fr 1fr;
+}
+
+.about-cta {
+  text-align: center;
+}
+
+@media (max-width: 980px) {
+  .hero,
+  .application-panel,
+  .partner-values,
+  .mission-grid,
+  .why-join-grid,
+  .process-grid,
+  .overview-grid,
+  .contact-grid,
+  .card-grid,
+  .partners-grid,
+  .feature-sections {
+    grid-template-columns: 1fr;
+  }
+
+  .main-nav,
+  .footer-links {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 640px) {
+  .site-header,
+  .site-footer,
+  main {
+    width: 100%;
+    padding: 0 16px;
+  }
+
+  .hero-copy h1,
+  .page-intro h1,
+  .about-hero h1,
+  .contact-hero h1 {
+    font-size: clamp(2.4rem, 8vw, 3.2rem);
+  }
+
+  .chat-form {
+    grid-template-columns: 1fr;
+  }
+}
